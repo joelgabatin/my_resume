@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bootstrap-Style Resume</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <ul class="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+<!-- Home -->
+<section id="home" class="hero home_banner lazy">
+  <div class="container hero-flex">
+    
+    <!-- Left: Profile Image -->
+    <div class="hero-image">
+      <img src="img/home-left-1.png" class="profile" alt="Profile Picture" />	
+    </div>
+
+    <!-- Right: Banner Text -->
+    <div class="hero-content">
+        <h5>This is me</h5>
+        <h2>Travor James</h2>
+        <p>You will begin to realise why this exercise is called the Dickens Pattern (with reference to the ghost showing Scrooge some different futures)</p>
+        <a class="banner_btn" href="#">Discover Now</a>		
+    </div>
+
+  </div>
+</section>
+
+
+<!-- About -->
+<section id="about" class="section  lazy">
+<div class="container">
+    <h2>About Me</h2>
+    <p class="intro">
+    I'm a Tourism Management student with a passion for travel planning, events, and digital creativity. I enjoy combining technology with hospitality service!
+    </p>
+
+    <div class="hobby-grid">
+    <div class="hobby-card">
+        <h3>🎮 Gaming</h3>
+        <p>I love immersive story-based games.</p>
+    </div>
+    <div class="hobby-card">
+        <h3>📸 Photography</h3>
+        <p>Capturing scenic spots and candid moments.</p>
+    </div>
+    <div class="hobby-card">
+        <h3>🛫 Traveling</h3>
+        <p>Exploring places and cultures is my thing!</p>
+    </div>
+    </div>
+</div>
+</section>
+
+
+<!-- Education -->
+<section id="education" class="section bg-light lazy">
+<div class="container">
+    <h2>Education</h2>
+    <ul>
+    <li><strong>ABC University</strong> – BS Tourism Management (2023–Present)</li>
+    <li><strong>XYZ High School</strong> – ABM Strand (2021–2023)</li>
+    </ul>
+</div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section lazy">
+<div class="container">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+    <li>Tour Planning</li>
+    <li>HTML & CSS</li>
+    <li>Customer Service</li>
+    <li>Communication</li>
+    </ul>
+</div>
+</section>
+
+<!-- Web Development Projects -->
+<section id="projects" class="section lazy">
+  <div class="container">
+    <h2>Web Development Projects</h2>
+    <div class="row">
+
+      <!-- Project: Personal Portfolio -->
+      <div class="col-4">
+        <div class="card">
+          <h3>Personal Resume Website</h3>
+          <p>One-page responsive site built using HTML and CSS only. Includes sections like About, Skills, Projects, and Contact.</p>
+          <p><strong>Tech:</strong> HTML, CSS</p>
+          <p><a href="#" target="_blank">[View Project]</a></p>
+        </div>
+      </div>
+
+      <!-- Project: Tourism Landing Page -->
+      <div class="col-4">
+        <div class="card">
+          <h3>Tourism Agency Landing Page</h3>
+          <p>Designed a static homepage layout for a fictional travel agency promoting local tours and packages.</p>
+          <p><strong>Tech:</strong> HTML, CSS (Flexbox)</p>
+          <p><a href="#" target="_blank">[View Project]</a></p>
+        </div>
+      </div>
+
+      <!-- Project: Blog Layout Clone -->
+      <div class="col-4">
+        <div class="card">
+          <h3>Blog Layout Clone</h3>
+          <p>Replicated a minimalist blog homepage using HTML semantics and CSS Grid, based on a real-world design reference.</p>
+          <p><strong>Tech:</strong> HTML5, CSS Grid</p>
+          <p><a href="#" target="_blank">[View Project]</a></p>
+        </div>
+      </div>
+
+      <!-- Project: CSS Components -->
+      <div class="col-4">
+        <div class="card">
+          <h3>CSS Component Library</h3>
+          <p>Created reusable components like buttons, cards, and forms styled without any framework. Bootstrap-inspired.</p>
+          <p><strong>Tech:</strong> Raw CSS</p>
+          <p><a href="#" target="_blank">[View Project]</a></p>
+        </div>
+      </div>
+
+      <!-- Project: Image Gallery Page -->
+      <div class="col-4">
+        <div class="card">
+          <h3>Responsive Image Gallery</h3>
+          <p>A fully responsive image grid gallery that adjusts layout based on screen size using CSS media queries.</p>
+          <p><strong>Tech:</strong> HTML, CSS (Grid/Flexbox)</p>
+          <p><a href="#" target="_blank">[View Project]</a></p>
+        </div>
+    </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+  <section id="contact" class="section lazy">
+    <div class="container">
+      <h2>Contact</h2>
+      <p>Email: your@email.com | Phone: 0912-345-6789</p>
+      <form class="form">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container text-center">
+      <p>&copy; 2025 Your Name. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="js/lazyloading.js"> </script>
+
+</body>
+</html>

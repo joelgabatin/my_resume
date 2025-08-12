@@ -1,0 +1,343 @@
+/* Reset + Base */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+}
+
+img {
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Containers and Grid */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+[class^="col-"] {
+  padding: 10px;
+}
+
+.col-4 { width: 100%; }
+.col-6 { width: 100%; }
+
+@media (min-width: 768px) {
+  .col-4 { width: 31.33%; }
+  .col-6 { width: 50%; }
+}
+
+/* Navbar */
+.navbar {
+  background: #1f1f1f;
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: flex-end;
+}
+
+.nav li a {
+  color: #fff;
+  transition: 0.3s;
+}
+
+.nav li a:hover {
+  color: #00bcd4;
+}
+
+
+
+.bg-light {
+  background: #f5f5f5;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #00bcd4, #2196f3);
+  color: white;
+  text-align: center;
+  color: black;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.primary {
+  color: #ffeb3b;
+}
+
+
+/* Cards */
+.card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  height: 250px;
+}
+
+/* Skills */
+.skills-list li {
+  margin-bottom: 10px;
+}
+
+/* Forms */
+.form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 400px;
+}
+
+.form input,
+.form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.btn {
+  background: #2196f3;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #1976d2;
+}
+
+/* Footer */
+.footer {
+  background: #1f1f1f;
+  color: white;
+  padding: 20px;
+}
+
+
+/*#############################################
+
+/* General Section Styling */
+.section {
+  padding: 80px 20px;
+  background: #fff;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.section .intro {
+  margin-bottom: 40px;
+  font-size: 1.1rem;
+  max-width: 800px;
+}
+
+/* Grid Layout for Hobbies */
+.hobby-grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.hobby-card {
+  flex: 1;
+  min-width: 280px;
+  max-width: 32%;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.hobby-card:hover {
+  transform: translateY(-5px);
+}
+
+.hobby-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hobby-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  .hobby-grid {
+    flex-direction: column;
+  }
+
+  .hobby-card {
+    max-width: 100%;
+  }
+}
+
+/* About Me Section */
+#about.section {
+  padding: 80px 20px;
+  background-color: #fffaf0; /* Cream background */
+}
+
+/* About Me Section */
+#skills.section {
+  padding: 80px 20px;
+  background-color: #fffaf0; /* Cream background */
+}
+
+.lazy {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 2s ease;
+}
+
+.lazy.loaded {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.home_banner {
+background: url(../img/home-banner.jpg) no-repeat scroll center center;
+background-size: cover;
+
+}
+
+/* Hero Banner Flex Layout */
+.hero-flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 80px 20px;
+}
+
+/* Left: Image */
+.hero-image {
+  flex: 1;
+  text-align: center;
+}
+
+.hero-image img.profile {
+  width: 280px;
+  height: auto;
+}
+
+/* Right: Text */
+.hero-content {
+  flex: 1;
+  text-align: left;
+  max-width: 500px;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero-content .tagline {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .hero-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+}
+
+#home h5{
+    font-size: 14px;
+    font-family: "Roboto", sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 2.1px;
+    /* margin-bottom: 20px; */
+}
+
+#home h2{
+    margin-top: 0px;
+    font-size: 48px;
+    font-weight: bold;
+    font-family: "Heebo", sans-serif;
+    line-height: 54px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+#home .banner_btn {
+    padding: 0px 42px;
+    line-height: 50px;
+    background-image: linear-gradient(to right, #8490ff 0%, #62bdfc 48%, #8490ff 100%);
+    background-size: 200% auto;
+    color: #fff;
+    display: inline-block;
+    border-radius: 5px;
+    font-size: 13px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    transition: all 300ms linear 0s;
+}
